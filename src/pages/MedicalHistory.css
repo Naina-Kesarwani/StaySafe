@@ -1,0 +1,274 @@
+.medical-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 40px 20px 60px;
+  box-sizing: border-box;
+}
+
+.medical-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.medical-header {
+  margin-bottom: 35px;
+}
+
+.step-label {
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.medical-header h1 {
+  margin: 0;
+  font-size: clamp(30px, 5vw, 44px);
+  color: #172554;
+}
+
+.medical-header p {
+  max-width: 650px;
+  margin-top: 12px;
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.medical-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.medical-section h2 {
+  margin: 0;
+  color: #172554;
+  font-size: 20px;
+}
+
+.section-description {
+  color: #64748b;
+  margin: 8px 0 18px;
+  line-height: 1.5;
+}
+
+.condition-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.condition-card,
+.none-card,
+.choice-button,
+.blood-button {
+  border: 1px solid #dbe3ec;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 12px;
+  min-height: 52px;
+  padding: 12px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.condition-card:hover,
+.none-card:hover,
+.choice-button:hover,
+.blood-button:hover {
+  border-color: #0f766e;
+}
+
+.condition-card.selected,
+.none-card.selected,
+.choice-button.selected,
+.blood-button.selected {
+  background: #ecfdf5;
+  border-color: #0f766e;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.condition-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 50%;
+  margin-right: 8px;
+  font-size: 12px;
+}
+
+.selected .condition-check {
+  border-color: #0f766e;
+  background: #0f766e;
+  color: white;
+}
+
+.none-card {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.choice-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.choice-button {
+  text-align: center;
+}
+
+.medical-textarea {
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+  border: 1px solid #dbe3ec;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.medical-textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.08);
+}
+
+.medicine-list {
+  margin-top: 15px;
+}
+
+.medicine-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.medicine-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  color: #172554;
+  font-weight: 700;
+}
+
+.remove-medicine {
+  border: none;
+  background: transparent;
+  color: #dc2626;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.medicine-card input,
+.medicine-card select {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #dbe3ec;
+  border-radius: 10px;
+  padding: 0 13px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 14px;
+  background: white;
+  outline: none;
+}
+
+.medicine-card input:focus,
+.medicine-card select:focus {
+  border-color: #0f766e;
+}
+
+.add-medicine {
+  width: 100%;
+  border: 1px dashed #0f766e;
+  background: #ecfdf5;
+  color: #0f766e;
+  border-radius: 12px;
+  padding: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.blood-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.blood-button {
+  text-align: center;
+}
+
+.next-button {
+  width: 100%;
+  height: 56px;
+  border: none;
+  border-radius: 14px;
+  background: #0f766e;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: 0.2s ease;
+}
+
+.next-button:hover {
+  background: #0d655e;
+}
+
+.next-button span {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .medical-page {
+    padding: 25px 14px 40px;
+  }
+
+  .medical-section {
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .condition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .choice-row {
+    grid-template-columns: 1fr;
+  }
+
+  .blood-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .medical-header h1 {
+    font-size: 30px;
+  }
+}

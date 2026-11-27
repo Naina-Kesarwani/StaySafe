@@ -1,0 +1,211 @@
+/* src/pages/BodyConcern.css */
+.body-concern-page {
+  min-height: 100vh;
+  background: #1f1f1f;
+  color: #fff;
+  padding: 90px 24px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.body-concern-container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.body-concern-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.step-label {
+  color: #ff9f00;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.body-concern-header h1 {
+  font-size: 1.8rem;
+  margin: 0 0 8px;
+}
+
+.body-concern-header p {
+  color: #c5c5c5;
+  margin: 0;
+}
+
+.body-concern-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.anatomy-column {
+  flex: 1 1 420px;
+  max-width: 480px;
+}
+
+.panel-column {
+  flex: 1 1 380px;
+  max-width: 480px;
+}
+
+/* Front/Back toggle */
+.anatomy-toolbar {
+  display: flex;
+  gap: 8px;
+  background: #4d4848;
+  border-radius: 999px;
+  padding: 4px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.view-btn {
+  background: transparent;
+  border: none;
+  color: #c5c5c5;
+  padding: 8px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 120ms ease;
+}
+
+.view-btn.active {
+  background: #1d53c2;
+  color: #fff;
+}
+
+.view-btn:hover:not(.active) {
+  color: #fff;
+}
+
+/* Anatomy viewer container */
+.anatomy-viewer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.hint {
+  color: #c5c5c5;
+  background: #2a2a2a;
+  padding: 14px 18px;
+  border-radius: 10px;
+}
+
+/* Concern Panel */
+.concern-panel {
+  background: #2a2a2a;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.concern-title {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+}
+
+.concern-title span {
+  color: #ff9f00;
+  text-transform: capitalize;
+}
+
+.concern-section {
+  margin-bottom: 20px;
+}
+
+.concern-section h4 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: #c5c5c5;
+  font-weight: 500;
+}
+
+.concern-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.concern-btn,
+.severity-btn {
+  background: #3a3a3a;
+  border: 2px solid transparent;
+  color: #e6e6e6;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 120ms ease;
+}
+
+.concern-btn:hover,
+.severity-btn:hover {
+  background: #4a4a4a;
+}
+
+.concern-btn.active,
+.severity-btn.active {
+  background: #ff9f00;
+  color: #1f1f1f;
+  border-color: #ff9f00;
+}
+
+.severity-mild.active {
+  background: #4caf50;
+  border-color: #4caf50;
+  color: #fff;
+}
+
+.severity-moderate.active {
+  background: #ff9800;
+  border-color: #ff9800;
+  color: #1f1f1f;
+}
+
+.severity-severe.active {
+  background: #d32f2f;
+  border-color: #d32f2f;
+  color: #fff;
+}
+
+.health-next-button {
+  margin-top: 8px;
+  width: 100%;
+  background: #1d53c2;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.health-next-button:hover:not(:disabled) {
+  background: #2b66e0;
+}
+
+.health-next-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.disclaimer {
+  max-width: 900px;
+  margin: 30px auto 0;
+  font-size: 0.8rem;
+  color: #999;
+  text-align: center;
+}
